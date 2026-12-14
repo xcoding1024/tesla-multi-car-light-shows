@@ -1,0 +1,32 @@
+We Wish You a Merry Christmas  |  TTBox  |  v1.0
+100 × Model Y (2025+)  ·  10 × 10  ·  1 min 50 s including the countdown
+
+1. Open parking.svg and align all cars with the arrows. The front row starts
+   at 001 on the right. Count left to 010. The second row starts at 011
+   on the right. Leave room around windows, charge ports and liftgates.
+2. Label one dedicated USB drive for each car. For car 007 copy only the
+   LightShow folder inside 007 to the root of its drive. Keep show.fseq
+   and show.mp3 together. Every car has its own light sequence.
+3. Test a few cars first. With cars in Park, plug the drives into data USB
+   ports. In Toybox > Light Show select the custom show and schedule the
+   same start time. Follow the screen prompts and stand clear of all cars.
+
+百车圣诞灯光秀  |  含童声倒计时，约 1 分 50 秒
+1. 打开 parking.svg，按箭头统一车头朝向。第一排从右往左为 001 至 010，
+   第二排从右侧 011 开始。给车窗、充电口盖和尾门留足活动空间。
+2. 每辆车准备一只专用 U 盘并贴上编号。以 007 号车为例，只把 007 目录中的
+   LightShow 文件夹复制到 U 盘根目录。保留其中的 show.fseq 和 show.mp3。
+3. 先用少量车辆排练。挂入驻车挡后把 U 盘插入支持数据传输的接口，在玩具箱
+   的灯光秀中选择自定义节目，预约相同的启动时间。按车机提示操作，全员远离车辆。
+
+Preview / 视频预览    https://youtu.be/5LHBQVcwJWw
+USB guide / U 盘指南  https://ttbox.coding1024.com/guides/tesla-light-show-usb?utm_source=github&utm_medium=referral&utm_campaign=christmas_100&utm_content=zip
+TTBox community / 社区  https://ttbox.coding1024.com/party?utm_source=github&utm_medium=referral&utm_campaign=christmas_100&utm_content=zip
+
+Choreography, maps and instructions © 2026 TTBox / xcoding1024
+https://github.com/xcoding1024/tesla-multi-car-light-shows
+CC BY 4.0  https://creativecommons.org/licenses/by/4.0/
+Music performed by Love to Sing. The audio, including the countdown,
+is excluded from CC BY 4.0. Rights remain with the respective owners.
+自有灯光编排、车位图和说明按 CC BY 4.0 许可。录音及倒计时不在该许可范围内，
+相关权利归各自权利人所有。
