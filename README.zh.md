@@ -8,9 +8,18 @@
 
 [![在 YouTube 观看 TTBox 特斯拉百车圣诞灯光秀预览](shows/christmas/we-wish-you-a-merry-christmas/preview.jpg)](https://youtu.be/5LHBQVcwJWw)
 
-**[GitHub 下载百车整包](https://github.com/xcoding1024/tesla-multi-car-light-shows/archive/refs/heads/main.zip)** &nbsp; · &nbsp; [按车号找文件](shows/christmas/we-wish-you-a-merry-christmas/README.zh.md#按车号选择文件) &nbsp; · &nbsp; [打印车位图](shows/christmas/we-wish-you-a-merry-christmas/parking.svg)
+**[Google Drive 下载百车整包](https://drive.google.com/file/d/1pUPVh9MUwJq2wAzVpvpVa9pSfGN1T2eP/view?usp=drive_link)** &nbsp; · &nbsp; [按车号找文件](shows/christmas/we-wish-you-a-merry-christmas/README.zh.md#按车号选择文件) &nbsp; · &nbsp; [打印车位图](shows/christmas/we-wish-you-a-merry-christmas/parking.svg)
 
 [观看 YouTube 视频](https://youtu.be/5LHBQVcwJWw) · TTBox 虚拟车队预览 · **2025 年及以后款 Model Y** · 10 × 10 方阵 · 含倒计时约 1 分 50 秒
+
+<details>
+<summary>ZIP v1.0 · 420 MB · SHA-256</summary>
+
+`feb12548e5403f0dfb2f6750b70f5ac73311055d502f8b67a15036b6716d9fb8`
+
+本节目整包共 419,999,625 字节。[查看逐文件校验值](shows/christmas/we-wish-you-a-merry-christmas/checksums.sha256)
+
+</details>
 
 ## 按主题浏览
 
@@ -18,7 +27,7 @@
 
 | 节目 | 车辆数 | 车型 | 阵型 | 预览 | 下载 |
 | --- | ---: | --- | --- | --- | --- |
-| [We Wish You a Merry Christmas](shows/christmas/we-wish-you-a-merry-christmas/README.zh.md) · Love to Sing | 100 | Model Y 2025+ | 10 × 10 | [YouTube](https://youtu.be/5LHBQVcwJWw) | [整包](https://github.com/xcoding1024/tesla-multi-car-light-shows/archive/refs/heads/main.zip) |
+| [We Wish You a Merry Christmas](shows/christmas/we-wish-you-a-merry-christmas/README.zh.md) · Love to Sing | 100 | Model Y 2025+ | 10 × 10 | [YouTube](https://youtu.be/5LHBQVcwJWw) | [整包](https://drive.google.com/file/d/1pUPVh9MUwJq2wAzVpvpVa9pSfGN1T2eP/view?usp=drive_link) |
 
 ## 车队准备
 

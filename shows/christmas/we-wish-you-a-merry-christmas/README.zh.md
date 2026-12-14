@@ -4,7 +4,7 @@
 
 童声倒计时结束后，红、白、绿三色灯光在 100 辆珍珠白 Model Y 之间铺开。车窗、充电口盖和尾门随音乐依次舞动。
 
-**[GitHub 下载完整节目](https://github.com/xcoding1024/tesla-multi-car-light-shows/archive/refs/heads/main.zip)** · [按车号选择文件](#按车号选择文件) · [打印车位图](parking.svg)
+**[Google Drive 下载完整节目](https://drive.google.com/file/d/1pUPVh9MUwJq2wAzVpvpVa9pSfGN1T2eP/view?usp=drive_link)** · [按车号选择文件](#按车号选择文件) · [打印车位图](parking.svg)
 
 [![Love to Sing 演唱的 We Wish You a Merry Christmas 特斯拉百车联动灯光秀预览](preview.jpg)](https://youtu.be/5LHBQVcwJWw)
 
@@ -13,6 +13,15 @@
 | 车队 | 阵型 | 演唱 | 版本 |
 | --- | --- | --- | --- |
 | 100 辆 Model Y（2025 年及以后款） | 10 × 10 | Love to Sing | v1.0 |
+
+<details>
+<summary>ZIP v1.0 · 420 MB · SHA-256</summary>
+
+`feb12548e5403f0dfb2f6750b70f5ac73311055d502f8b67a15036b6716d9fb8`
+
+本节目整包共 419,999,625 字节。[查看逐文件校验值](checksums.sha256)
+
+</details>
 
 ## 按车号选择文件
 

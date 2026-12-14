@@ -4,7 +4,7 @@
 
 A children’s countdown opens the show. Red, white and green waves sweep across 100 pearl white Model Ys, with windows, charge ports and liftgates joining the choreography.
 
-**[Download the complete show · GitHub](https://github.com/xcoding1024/tesla-multi-car-light-shows/archive/refs/heads/main.zip)** · [Choose your car](#choose-your-car) · [Printable parking map](parking.svg)
+**[Download the complete show · Google Drive](https://drive.google.com/file/d/1pUPVh9MUwJq2wAzVpvpVa9pSfGN1T2eP/view?usp=drive_link)** · [Choose your car](#choose-your-car) · [Printable parking map](parking.svg)
 
 [![We Wish You a Merry Christmas by Love to Sing — synchronized Tesla light show for 100 Model Ys](preview.jpg)](https://youtu.be/5LHBQVcwJWw)
 
@@ -13,6 +13,15 @@ A children’s countdown opens the show. Red, white and green waves sweep across
 | Fleet | Formation | Recording | Version |
 | --- | --- | --- | --- |
 | 100 × Model Y (2025+) | 10 × 10 | Love to Sing | v1.0 |
+
+<details>
+<summary>ZIP v1.0 · 420 MB · SHA-256</summary>
+
+`feb12548e5403f0dfb2f6750b70f5ac73311055d502f8b67a15036b6716d9fb8`
+
+The show ZIP contains 419,999,625 bytes. [Check individual files](checksums.sha256)
+
+</details>
 
 ## Choose your car
 

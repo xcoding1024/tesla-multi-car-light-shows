@@ -8,9 +8,18 @@ Download synchronized Tesla light shows for car clubs, Christmas celebrations an
 
 [![Watch a 100-car Tesla Christmas light show in TTBox on YouTube](shows/christmas/we-wish-you-a-merry-christmas/preview.jpg)](https://youtu.be/5LHBQVcwJWw)
 
-**[Download all 100 cars · GitHub](https://github.com/xcoding1024/tesla-multi-car-light-shows/archive/refs/heads/main.zip)** &nbsp; · &nbsp; [Find your car](shows/christmas/we-wish-you-a-merry-christmas/README.md#choose-your-car) &nbsp; · &nbsp; [Parking map](shows/christmas/we-wish-you-a-merry-christmas/parking.svg)
+**[Download all 100 cars · Google Drive](https://drive.google.com/file/d/1pUPVh9MUwJq2wAzVpvpVa9pSfGN1T2eP/view?usp=drive_link)** &nbsp; · &nbsp; [Find your car](shows/christmas/we-wish-you-a-merry-christmas/README.md#choose-your-car) &nbsp; · &nbsp; [Parking map](shows/christmas/we-wish-you-a-merry-christmas/parking.svg)
 
 [Watch on YouTube](https://youtu.be/5LHBQVcwJWw) · Virtual fleet preview in TTBox · **Model Y 2025+** · 10 × 10 · 1 min 50 s including the countdown
+
+<details>
+<summary>ZIP v1.0 · 420 MB · SHA-256</summary>
+
+`feb12548e5403f0dfb2f6750b70f5ac73311055d502f8b67a15036b6716d9fb8`
+
+The show ZIP contains 419,999,625 bytes. [Check individual files](shows/christmas/we-wish-you-a-merry-christmas/checksums.sha256)
+
+</details>
 
 ## Shows by theme
 
@@ -18,7 +27,7 @@ Download synchronized Tesla light shows for car clubs, Christmas celebrations an
 
 | Show | Cars | Model | Formation | Preview | Download |
 | --- | ---: | --- | --- | --- | --- |
-| [We Wish You a Merry Christmas](shows/christmas/we-wish-you-a-merry-christmas/README.md) · Love to Sing | 100 | Model Y 2025+ | 10 × 10 | [YouTube](https://youtu.be/5LHBQVcwJWw) | [ZIP](https://github.com/xcoding1024/tesla-multi-car-light-shows/archive/refs/heads/main.zip) |
+| [We Wish You a Merry Christmas](shows/christmas/we-wish-you-a-merry-christmas/README.md) · Love to Sing | 100 | Model Y 2025+ | 10 × 10 | [YouTube](https://youtu.be/5LHBQVcwJWw) | [ZIP](https://drive.google.com/file/d/1pUPVh9MUwJq2wAzVpvpVa9pSfGN1T2eP/view?usp=drive_link) |
 
 ## Set up your fleet
 
