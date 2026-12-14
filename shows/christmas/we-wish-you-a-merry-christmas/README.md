@@ -6,8 +6,6 @@ A children’s countdown opens the show. Red, white and green waves sweep across
 
 **[Download the complete show · Google Drive](https://drive.google.com/file/d/1pUPVh9MUwJq2wAzVpvpVa9pSfGN1T2eP/view?usp=drive_link)** · [Choose your car](#choose-your-car) · [Printable parking map](parking.svg)
 
-[![We Wish You a Merry Christmas by Love to Sing — synchronized Tesla light show for 100 Model Ys](preview.jpg)](https://youtu.be/5LHBQVcwJWw)
-
 [Watch the TTBox virtual fleet preview on YouTube](https://youtu.be/5LHBQVcwJWw). The video includes an introduction and closing credits. The sequence itself runs for **1 min 50 s** including the countdown.
 
 | Fleet | Formation | Recording | Version |

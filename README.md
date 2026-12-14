@@ -4,9 +4,9 @@
 
 Download synchronized Tesla light shows for car clubs, Christmas celebrations and community events. Each show comes with ready-to-use FSEQ files, matching music and a parking map. Created with [TTBox](https://ttbox.coding1024.com/download?utm_source=github&utm_medium=referral&utm_campaign=multi_car_light_shows&utm_content=home_en).
 
-## We Wish You a Merry Christmas · 100 cars
+[![100 Teslas count down from 3 to 1 in the TTBox multi-car light show preview](assets/tesla-multi-car-countdown.gif)](https://youtu.be/oif4PnWbD-c)
 
-[![Watch a 100-car Tesla Christmas light show in TTBox on YouTube](shows/christmas/we-wish-you-a-merry-christmas/preview.jpg)](https://youtu.be/5LHBQVcwJWw)
+## We Wish You a Merry Christmas · 100 cars
 
 **[Download all 100 cars · Google Drive](https://drive.google.com/file/d/1pUPVh9MUwJq2wAzVpvpVa9pSfGN1T2eP/view?usp=drive_link)** &nbsp; · &nbsp; [Find your car](shows/christmas/we-wish-you-a-merry-christmas/README.md#choose-your-car) &nbsp; · &nbsp; [Parking map](shows/christmas/we-wish-you-a-merry-christmas/parking.svg)
 

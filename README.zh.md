@@ -4,9 +4,9 @@
 
 为车友聚会、圣诞庆典和社区活动挑选同步灯光秀。每套节目都包含逐车 FSEQ 灯光文件、配套音乐和车位图，使用 [TTBox](https://ttbox.coding1024.com/zh/download?utm_source=github&utm_medium=referral&utm_campaign=multi_car_light_shows&utm_content=home_zh) 制作。
 
-## 圣诞百车灯光秀 · We Wish You a Merry Christmas
+[![TTBox 特斯拉多车联动灯光秀宣传片，百辆车用灯光倒数 3、2、1](assets/tesla-multi-car-countdown.gif)](https://youtu.be/oif4PnWbD-c)
 
-[![在 YouTube 观看 TTBox 特斯拉百车圣诞灯光秀预览](shows/christmas/we-wish-you-a-merry-christmas/preview.jpg)](https://youtu.be/5LHBQVcwJWw)
+## 圣诞百车灯光秀 · We Wish You a Merry Christmas
 
 **[Google Drive 下载百车整包](https://drive.google.com/file/d/1pUPVh9MUwJq2wAzVpvpVa9pSfGN1T2eP/view?usp=drive_link)** &nbsp; · &nbsp; [按车号找文件](shows/christmas/we-wish-you-a-merry-christmas/README.zh.md#按车号选择文件) &nbsp; · &nbsp; [打印车位图](shows/christmas/we-wish-you-a-merry-christmas/parking.svg)
 

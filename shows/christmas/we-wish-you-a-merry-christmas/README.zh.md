@@ -6,8 +6,6 @@
 
 **[Google Drive 下载完整节目](https://drive.google.com/file/d/1pUPVh9MUwJq2wAzVpvpVa9pSfGN1T2eP/view?usp=drive_link)** · [按车号选择文件](#按车号选择文件) · [打印车位图](parking.svg)
 
-[![Love to Sing 演唱的 We Wish You a Merry Christmas 特斯拉百车联动灯光秀预览](preview.jpg)](https://youtu.be/5LHBQVcwJWw)
-
 [在 YouTube 观看 TTBox 虚拟车队预览](https://youtu.be/5LHBQVcwJWw)。视频包含开场和片尾，节目本身含倒计时约 **1 分 50 秒**。
 
 | 车队 | 阵型 | 演唱 | 版本 |
