@@ -28,6 +28,7 @@
 | 节目 | 车辆数 | 车型 | 阵型 | 预览 | 下载 |
 | --- | ---: | --- | --- | --- | --- |
 | [We Wish You a Merry Christmas](shows/christmas/we-wish-you-a-merry-christmas/README.zh.md) · Love to Sing | 100 | Model Y 2025+ | 10 × 10 | [YouTube](https://youtu.be/5LHBQVcwJWw) | [整包](https://drive.google.com/file/d/1pUPVh9MUwJq2wAzVpvpVa9pSfGN1T2eP/view?usp=drive_link) |
+| [Last Christmas](shows/christmas/last-christmas/README.zh.md) · Taylor Swift | 50 | Model 3 Highland (2024+) | 四圈同心圆 | [倒数截图](assets/last-christmas-countdown.jpg) | [按车号下载](shows/christmas/last-christmas/README.zh.md#按车号下载) |
 
 ## 车队准备
 

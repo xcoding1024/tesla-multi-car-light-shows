@@ -28,6 +28,7 @@ The show ZIP contains 419,999,625 bytes. [Check individual files](shows/christma
 | Show | Cars | Model | Formation | Preview | Download |
 | --- | ---: | --- | --- | --- | --- |
 | [We Wish You a Merry Christmas](shows/christmas/we-wish-you-a-merry-christmas/README.md) · Love to Sing | 100 | Model Y 2025+ | 10 × 10 | [YouTube](https://youtu.be/5LHBQVcwJWw) | [ZIP](https://drive.google.com/file/d/1pUPVh9MUwJq2wAzVpvpVa9pSfGN1T2eP/view?usp=drive_link) |
+| [Last Christmas](shows/christmas/last-christmas/README.md) · Taylor Swift | 50 | Model 3 Highland (2024+) | 4 rings | [Countdown stills](assets/last-christmas-countdown.jpg) | [By car](shows/christmas/last-christmas/README.md#download-by-car) |
 
 ## Set up your fleet
 

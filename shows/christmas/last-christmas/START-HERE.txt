@@ -1,0 +1,39 @@
+Last Christmas — Taylor Swift  |  50 Tesla Model 3 Highland (2024+)  |  v1.0
+Four rings  ·  3 min 38 s including the English voice countdown
+
+1. Print parking.svg. All cars face outward. Number the cars clockwise in
+   each ring. Start with 001–005 in the center, then 006–015, 016–030 and
+   031–050 on the outer edge. Allow space for windows, liftgates and
+   charge port doors to move.
+2. Back up your USB drives and label one per car. For car 031, copy the
+   LightShow folder from 031 to the root of its drive. Keep show.fseq and
+   show.mp3 together. Each car has its own light sequence.
+3. Rehearse with a few cars in Park. Plug the drives into data USB ports.
+   In Toybox > Light Show, choose the custom show and schedule the same
+   start time on every car. Follow the prompts and keep everyone clear.
+4. A female voice counts down from eight. Watch for the outer headlights
+   at eight, then the rear lights at seven. Each ring stays lit while the
+   next joins. By one, all 50 cars are lit. The countdown is in the MP3.
+
+《Last Christmas》· Taylor Swift · 50 辆焕新版 Model 3（2024 年款起）
+四圈同心圆，含英文女声倒数，全长约 3 分 38 秒。
+
+1. 打印 parking.svg，所有车头朝外。每圈按顺时针编号，由内到外为
+   001–005、006–015、016–030、031–050。为车窗、尾门和充电口盖留足空间。
+2. 先备份 U 盘，再按车号分配。以 031 号车为例，把 031 目录中的 LightShow
+   文件夹复制到该车 U 盘根目录。保留里面的 show.fseq 和 show.mp3。
+3. 先用少量车辆排练。挂入驻车挡，将 U 盘插入支持数据传输的 USB 口。
+   在玩具箱的灯光秀里选自定义节目，全队预约同一时间。按车机提示操作，
+   所有人远离活动部件。
+4. 女声报 8 时最外圈亮前灯，报 7 时加亮后灯，随后逐圈向内。亮过的灯保持
+   到倒数结束，报 1 时全队亮起。倒数已包含在 MP3 中，无需另加。
+
+USB guide / U 盘指南  https://ttbox.coding1024.com/guides/tesla-light-show-usb
+TTBox  https://ttbox.coding1024.com/
+https://github.com/xcoding1024/tesla-multi-car-light-shows
+
+Choreography, maps and instructions © 2026 TTBox / xcoding1024
+CC BY 4.0  https://creativecommons.org/licenses/by/4.0/
+The Taylor Swift recording and countdown audio are excluded from this
+license. Audio rights remain with their respective owners.
+灯光编排、车位图和说明使用 CC BY 4.0 许可。歌曲录音和倒数音频的权利归各自权利人所有。
